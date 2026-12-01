@@ -26,5 +26,3 @@ Generate a static QR code only after the final URL is live. Test it on multiple 
 ## Local preview
 
 Install Ruby, run `bundle install`, then `bundle exec jekyll serve`. GitHub Pages can build this site without a local Ruby setup.
-
-To check generated pages after a build, run `python3 _tests/check_site.py`.
