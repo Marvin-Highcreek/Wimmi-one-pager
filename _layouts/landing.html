@@ -1,0 +1,60 @@
+---
+layout: default
+---
+{% assign copy = site.data[page.lang] %}
+{% if page.lang == "en" %}
+  {% assign privacy_url = "/en/datenschutz/" %}
+{% else %}
+  {% assign privacy_url = "/de/datenschutz/" %}
+{% endif %}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">{{ copy.eyebrow }}</p>
+    <h1>{{ copy.headline }}</h1>
+    <p class="lead">{{ copy.intro }}</p>
+    <a class="button" href="#contact">{{ copy.primary_cta }}</a>
+  </div>
+  <img class="hero-image" src="{{ copy.hero_image | relative_url }}" alt="{{ copy.hero_image_alt | escape }}">
+</section>
+<section class="features section" id="features">
+  <h2>{{ copy.features_title }}</h2>
+  <ul class="feature-grid">
+    {% for feature in copy.features %}
+    <li class="feature-card">
+      <span class="feature-icon">{% include icon.html name=feature.icon %}</span>
+      <h3>{{ feature.title }}</h3>
+      <p>{{ feature.text }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+<section class="about section" id="about">
+  <img src="{{ copy.about_image | relative_url }}" alt="{{ copy.about_image_alt | escape }}">
+  <div>
+    <h2>{{ copy.about_title }}</h2>
+    <p>{{ copy.about_text }}</p>
+  </div>
+</section>
+<section class="contact section" id="contact">
+  <div class="contact-copy">
+    <h2>{{ copy.contact_title }}</h2>
+    <p>{{ copy.contact_text }}</p>
+    <p class="email-fallback">{{ copy.email_fallback }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  </div>
+  <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="{{ site.web3forms_key | escape }}">
+    <input type="hidden" name="subject" value="Wimmi website contact">
+    <input type="hidden" name="from_name" value="Wimmi Website">
+    <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off">
+    <label for="name">{{ copy.name_label }}</label>
+    <input id="name" name="name" type="text" autocomplete="name">
+    <label for="email">{{ copy.email_label }}</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <label class="consent">
+      <input type="checkbox" name="consent" value="yes" required>
+      <span>{{ copy.consent }} <a href="{{ privacy_url | relative_url }}">{{ copy.privacy }}</a>.</span>
+    </label>
+    <button class="button" type="submit">{{ copy.submit }} <span aria-hidden="true">↗</span></button>
+    <p id="form-message" role="status" aria-live="polite"></p>
+  </form>
+</section>
