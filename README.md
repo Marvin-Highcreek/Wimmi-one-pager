@@ -19,7 +19,7 @@ Review the privacy policy against Web3Forms' current terms and complete every ma
 
 ## Publish
 
-Enable GitHub Pages for the default branch and repository root. The current `baseurl` is `/Wimmi-one-pager` for the project Pages URL. For a custom domain, add the domain in Pages settings, add its DNS records, set `url` and clear `baseurl` in `_config.yml`, and add the domain to a root `CNAME` file. Wait for DNS and HTTPS provisioning, then test the final URL.
+Enable GitHub Pages for the default branch and repository root. The site runs on the custom domain `wimmi.eu` (`url` set, `baseurl` empty, root `CNAME` file). Without a custom domain, set `baseurl: "/Wimmi-one-pager"`. Wait for DNS and HTTPS provisioning, then test the final URL.
 
 Generate a static QR code only after the final URL is live. Test it on multiple phones and include the short URL in print as a fallback.
 
