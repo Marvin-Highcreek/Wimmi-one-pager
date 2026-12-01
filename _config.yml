@@ -1,9 +1,9 @@
 title: Wimmi
 description: Gemeinsam indoor fahren. Wimmi macht Kinder auf ihrem eigenen Fahrrad zum Teil des Indoor-Trainings.
-url: ""
+url: "https://www.wimmi.eu"
 baseurl: "/Wimmi-one-pager"
 email: "hello@wimmi.eu"
-web3forms_key: "51c7f0f8-ee91-45bf-a731-ad0570ea0fd6"
+web3forms_key: "7c08f1c7-f648-4f4c-b087-89701736df5e"
 markdown: kramdown
 exclude:
   - README.md
