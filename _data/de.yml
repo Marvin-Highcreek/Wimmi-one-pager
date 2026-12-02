@@ -7,7 +7,7 @@ eyebrow: ""
 headline: "Gemeinsam<br><span>im Flow.</span>"
 intro: "Mit Wimmi fahren Kinder beim Indoor-Training auf ihrem eigenen Fahrrad neben den Eltern."
 # ponytail: logo as placeholder until client photos arrive; put photos in assets/img/ and change the path
-hero_image: "/assets/img/Wimmi_main_2.PNG"
+hero_image: "/assets/img/Wimmi_main_2.png"
 hero_image_alt: "Platzhalterbild"
 primary_cta: "Auf dem laufenden bleiben"
 about_image: "/assets/img/Wimmi_Wortbild2.jpg"
